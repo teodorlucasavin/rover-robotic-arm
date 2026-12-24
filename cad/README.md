@@ -1,1 +1,1 @@
-
+In here I wanted to repost the CAD for the parts I downloaded online, which include the NEMA 17 motor and the 2 servos (one I used for prototyping, and the other one is included in the design), but I'm not allowed to repost them here from GrabCAD. Also, in here I have the full assemblies and the part assemblies of the robotic arm.
